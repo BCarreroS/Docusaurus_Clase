@@ -23,12 +23,12 @@ const config = {
   url: 'https://BCarreroS.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/ProyectoPrueba/',
+  baseUrl: '/Docusaurus_Clase/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
   organizationName: 'BCarreroS', // Usually your GitHub org/user name.
-  projectName: 'ProyectoPrueba', // Usually your repo name.
+  projectName: 'Docusaurus_Clase', // Usually your repo name.
   deploymentBranch: 'gh-pages', //Rama oculta donde se publica la web.
   trailingSlash: false,
   onBrokenLinks: 'throw',
