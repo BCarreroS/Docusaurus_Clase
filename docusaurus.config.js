@@ -14,6 +14,13 @@ const config = {
   tagline: 'Mi primer proyecto',
   favicon: 'img/favicon.ico',
 
+  // habilitar la sintaxis de markdown a mermaid
+  markdown: {
+    mermaid: true,
+  },
+  // inyectar la librería visual renderizadora
+  themes: ['@docusaurus/theme-mermaid'],
+
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
     v4: true, // Improve compatibility with the upcoming Docusaurus v4
@@ -112,6 +119,8 @@ const config = {
       prism: {
         theme: prismThemes.github,
         darkTheme: prismThemes.dracula,
+        // Añadimos soporte para los lenguajes impartidos en el CPR
+        additionalLanguages: ['sql', 'mysql'],
       },
     }),
 };
