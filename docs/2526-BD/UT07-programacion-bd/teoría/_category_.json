@@ -1,8 +1,0 @@
-{
-  "label": "📔 Teoría",
-  "position": 1,
-  "link": {
-    "type": "generated-index",
-    "description": "Fundamentos teóricos de la programación en base de datos."
-  }
-}

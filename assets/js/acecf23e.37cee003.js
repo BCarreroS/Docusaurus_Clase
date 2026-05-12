@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkproyecto_prueba=self.webpackChunkproyecto_prueba||[]).push([["3220"],{1912(s){s.exports=JSON.parse('{"blogBasePath":"/Docusaurus_Clase/blog","blogTitle":"Blog","authorsListPath":"/Docusaurus_Clase/blog/authors"}')}}]);
