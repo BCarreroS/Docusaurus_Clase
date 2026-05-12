@@ -1,0 +1,8 @@
+{
+  "label": "UT7 - LENGUAJE DE PROGRAMACIÓN DE BD",
+  "position": 8,
+  "link": {
+    "type": "generated-index",
+    "description": "Programación procedural en bases de datos: procedimientos, funciones, triggers y gestión de errores."
+  }
+}
